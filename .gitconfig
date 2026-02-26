@@ -1,0 +1,5 @@
+[user]
+	email = davidperezvillaroel@gmail.com
+	name = David Perez
+[core]
+	editor = code --wait
