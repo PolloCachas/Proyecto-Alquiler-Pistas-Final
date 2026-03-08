@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rankins_jijijiji</title>
+    <link rel="stylesheet" href="/CSS/rankings.css">
+</head>
+<body>
+    
+    <header id="barra-navegacion">
+
+        <div id="logo-contenedor">
+            
+            <a href="/HTML/pagina_principal.html">
+                <img src="/IMG/logo_albatera_sport.png" alt="Albatera Sport">
+            </a>
+
+        </div>
+
+        <nav id="menu-principal">
+
+            <a href="#" class="enlace-nav">Torneos</a>
+
+            <a href="/HTML/rankings.html" class="enlace-nav">Ranking</a>
+
+            <a href="/HTML/nosotros.html" class="enlace-nav">Nosotros</a>
+
+            <a href="#" class="enlace-nav"></a>
+
+        </nav>
+
+        <div id="acciones-usuario">
+
+            <a href="/HTML/index.html" title="Mi Perfil" class="icono-link">
+
+                <img src="/IMG/icono_usuario.png" alt="Usuario">
+
+            </a>
+            <a href="/HTML/index.html" title="Cerrar Sesión" class="icono-link">
+
+                <img src="/IMG/icono_cerrar_sesion.png" alt="Salir">
+
+            </a>
+        </div>
+
+    </header>
+
+
+    <main id="pagina-ranking">
+
+        <section class="hero-ranking">
+
+            <h1>Clasificación Albatera Sport</h1>
+            <p>Consulta tu posición en el ranking oficial de la temporada.</p>
+
+        </section>
+
+        <div class="tabs-ranking">
+
+            <input type="radio" id="rank-futbol" name="rank-tabs" checked>
+            <input type="radio" id="rank-tenis" name="rank-tabs">
+            <input type="radio" id="rank-voley" name="rank-tabs">
+
+            <div class="menu-tabs">
+
+                <label for="rank-futbol">Fútbol</label>
+                <label for="rank-tenis">Tenis</label>
+                <label for="rank-voley">Voley</label>
+
+            </div>
+
+            <div class="contenido-ranking">
+                
+                <div id="tabla-futbol" class="panel-rank">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>Pos</th>
+                                <th>Equipo</th>
+                                <th>PJ</th>
+                                <th>PG</th>
+                                <th>Puntos</th>
+                            </tr>
+
+                        </thead>
+                        <tbody>
+
+                            <tr><td>1</td><td>Los Galácticos</td><td>10</td><td>8</td><td>24</td></tr>
+                            <tr><td>2</td><td>Albatera FC</td><td>10</td><td>7</td><td>21</td></tr>
+
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="tabla-tenis" class="panel-rank">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Pos</th>
+                                <th>Jugador</th>
+                                <th>Partidos</th>
+                                <th>Victoria %</th>
+                                <th>Puntos</th>
+                            </tr>
+
+                        </thead>
+                        <tbody>
+
+                            <tr><td>1</td><td>Rafa N.</td><td>15</td><td>90%</td><td>1500</td></tr>
+                            <tr><td>2</td><td>Carlos A.</td><td>12</td><td>85%</td><td>1250</td></tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <div id="tabla-voleibol" class="panel-rank">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Pos</th>
+                                <th>Jugador</th>
+                                <th>Partidos</th>
+                                <th>Victoria %</th>
+                                <th>Puntos</th>
+                            </tr>
+
+                        </thead>
+                        <tbody>
+
+                            <tr><td>1</td><td>Arenal Emevé</td><td>15</td><td>90%</td><td>1500</td></tr>
+                            <tr><td>2</td><td>CV Tenerife Libby's La Laguna</td><td>12</td><td>85%</td><td>1250</td></tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+        </div>
+    </main>
+</body>
+</html>
