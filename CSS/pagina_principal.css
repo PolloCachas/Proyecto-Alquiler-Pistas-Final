@@ -1,0 +1,463 @@
+* {
+    box-sizing: border-box;
+}
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-image: url(/IMG/fondo_aver_sicuela.png);
+
+}
+
+#barra-navegacion {
+    display: flex;
+    width: 100%;
+    height: 70px; /* Altura más angosta y controlada */
+    background-color: #1B263B; /* Azul marino de fondo */
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+section, div {
+
+    max-width: 100%;
+}
+/* logo */
+#logo-contenedor {
+
+    height: 100%;
+    display: flex;
+    align-items: center;
+
+}
+
+#logo-contenedor img {
+
+    height: 50px; 
+    width: auto;
+
+}
+
+/* donde tengo los enlaces*/
+#menu-principal {
+    display: flex;
+    gap: 30px;
+}
+
+.enlace-nav {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.enlace-nav:hover {
+    color: #B37A23;
+    border-bottom: 2px solid #B37A23;
+}
+
+/* iconos de la derecha */
+#acciones-usuario {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.icono-link img {
+    width: 24px;
+    height: auto;
+
+}
+
+.icono-link:hover img {
+    transform: scale(1.1);
+    filter: none;
+}
+
+
+@media (max-width: 768px) {
+    #barra-navegacion {
+        padding: 0 15px;
+    }
+    #menu-principal {
+        display: none;
+    }
+}
+
+
+#quienes_somos {
+
+    width: 100%;
+    min-height: 600px;
+    background-image: url('/IMG/coaches_imagen.avif');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+}
+
+.contenedor_izquierdo {
+
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 50px;
+    display: flex;
+
+}
+
+.contenido_texto {
+
+    background: rgba(27, 38, 59, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 50px;
+    border-radius: 15px;
+    max-width: 600px;
+    text-align: center;
+    color: white;
+    border-left: 5px solid #B37A23;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+}
+
+.contenido_texto h2 {
+
+    margin-top: 0;
+    font-size: 2.5rem;
+    color: #B37A23;
+    text-transform: uppercase;
+
+}
+
+.contenido_texto p {
+
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+
+}
+
+@media (max-width: 600px) {
+    .contenido-texto h2 {
+        font-size: 1.8rem;
+    }
+    .contenido-texto p { 
+        font-size: 1rem;
+    }
+}
+/*tarjetas*/
+
+#seccion_ventajas {
+    display: flex;
+    height: fit-content;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 20px;
+    background-color: #f8f9fa;
+    margin-bottom: 70px;
+}
+
+.tarjeta-info {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border-bottom: 4px solid #B37A23;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-info:hover {
+    transform: translateY(-10px);
+}
+
+.icono_ventajas {
+    font-size: 3rem;
+    margin-right: 20px;
+}
+
+.texto_ventajas h3 {
+    margin: 0 0 10px 0;
+    color: #1B263B;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+}
+
+.texto_ventajas p {
+    margin: 0;
+    color: #555;
+    line-height: 1.5;
+}
+
+
+@media (max-width: 700px) {
+    .tarjeta-info {
+        flex-direction: column;
+        text-align: center;
+    }
+    .icono_ventajas {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}
+#seccion_ventajas {
+    width: 100%;
+    height: auto;
+    background-color: #1B263B;
+}
+
+.bloque_ventajas {
+    display: flex;
+    width: 100%;
+    min-height: 450px; 
+    overflow: hidden;
+}
+
+.bloque_ventajas.invertido {
+    flex-direction: row-reverse;
+}
+
+
+.mitad-texto, .mitad-imagen {
+    flex: 1;
+    min-width: 50%;
+}
+
+
+.mitad-texto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: #ffffff;
+    background-color: #1B263B;
+    border-bottom: 3px solid #B37A23; 
+}
+
+.contenido_ventajas {
+    max-width: 500px;
+}
+
+.contenido_ventajas h3 {
+    color: #B37A23;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+ 
+.contenido_ventajas p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.mitad-imagen {
+
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.mitad-imagen img {
+    width: 80%;
+    height: 80%;
+    padding: 20px;
+    object-fit: cover;
+}
+
+/* --- RESPONSIVE (Móvil) --- */
+@media (max-width: 900px) {
+    .bloque_ventajas, .bloque_ventajas.invertido {
+        flex-direction: column-reverse;
+        min-height: auto;
+    }
+
+    .mitad-texto, .mitad-imagen {
+        width: 100%;
+        flex: auto;
+    }
+
+    .mitad-imagen {
+        height: 300px;
+    }
+
+    .mitad-texto {
+        padding: 40px 20px;
+        text-align: center;
+    }
+}
+
+/*sección de retos*/
+
+#seccion_shorts {
+    width: 100%;
+    padding: 20px 40px;
+    background-color: #1B263B;
+    margin-bottom: 100px;
+}
+
+.titulo_seccion_retos {
+    color: #B37A23;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    font-size: 2.2rem;
+}
+
+.contenedor_shorts {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto; /* Activa el scroll horizontal como en YouTube */
+    padding-bottom: 20px;
+    scrollbar-width: thin; /* Para que la barra de scroll sea finita */
+    scrollbar-color: #B37A23 transparent;
+}
+
+/* Personalización de la barra de scroll para Chrome/Safari */
+.contenedor_shorts::-webkit-scrollbar {
+    height: 8px;
+}
+.contenedor_shorts::-webkit-scrollbar-thumb {
+    background: #B37A23;
+    border-radius: 10px;
+}
+
+.video_short {
+    flex: 0 0 250px; /* Tamaño fijo para que no se encojan */
+    height: 445px;   /* Proporción vertical */
+    background-color: #000;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.video_short:hover {
+    transform: scale(1.05);
+}
+
+.video_short video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Para que el vídeo llene todo el espacio */
+}
+
+.info_short {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(transparent, #B37A23);
+    color: white;
+}
+
+.info_short h4 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.info_short span {
+
+    font-size: 0.8rem;
+    opacity: 0.8;
+
+}
+
+/* contenedor principal */
+#seccion_horarios {
+    padding: 50px 20px;
+    background-color: #f8f9fa;
+    text-align: center;
+}
+
+
+input[name="deportes"] {
+    display: none;
+}
+
+/* menu css (etiquetas) */
+.menu_pestanas {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.menu_pestanas label {
+    padding: 10px 25px;
+    margin: 0 5px;
+    background: #1B263B;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* logica*/
+#radio_futbol:checked ~ .menu_pestanas label[for="radio_futbol"],
+#radio_tenis:checked ~ .menu_pestanas label[for="radio_tenis"],
+#radio_voley:checked ~ .menu_pestanas label[for="radio_voley"] {
+    background: #B37A23;
+    font-weight: bold;
+}
+
+.panel {
+    display: none;
+}
+
+#radio_futbol:checked ~ .contenido_horarios #panel_futbol {
+    display: block;
+}
+
+#radio_tenis:checked ~ .contenido_horarios #panel_tenis {
+    display: block;
+}
+
+#radio_voley:checked ~ .contenido_horarios #panel_voley {
+    display: block;
+}
+
+.mi_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+.bloque {
+    padding: 15px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.bloque b {
+    color: #B37A23;
+    display: block;
+    margin-top: 5px;
+}
