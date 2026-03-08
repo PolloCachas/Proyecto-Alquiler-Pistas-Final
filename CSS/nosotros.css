@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+}
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-image: url(/IMG/fondo_aver_sicuela.png);
+
+}
+
+#barra-navegacion {
+    display: flex;
+    width: 100%;
+    height: 70px; /* Altura más angosta y controlada */
+    background-color: #1B263B; /* Azul marino de fondo */
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+section, div {
+
+    max-width: 100%;
+}
+/* logo */
+#logo-contenedor {
+
+    height: 100%;
+    display: flex;
+    align-items: center;
+
+}
+
+#logo-contenedor img {
+
+    height: 50px; 
+    width: auto;
+
+}
+
+/* donde tengo los enlaces*/
+#menu-principal {
+    display: flex;
+    gap: 30px;
+}
+
+.enlace-nav {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.enlace-nav:hover {
+    color: #B37A23;
+    border-bottom: 2px solid #B37A23;
+}
+
+/* iconos de la derecha */
+#acciones-usuario {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.icono-link img {
+    width: 24px;
+    height: auto;
+
+}
+
+.icono-link:hover img {
+    transform: scale(1.1);
+    filter: none;
+}
+
+
+@media (max-width: 768px) {
+    #barra-navegacion {
+        padding: 0 15px;
+    }
+    #menu-principal {
+        display: none;
+    }
+}
+
+/* Hero de la página */
+.hero-nosotros {
+    padding: 80px 20px;
+    background-color: #1B263B;
+    text-align: center;
+    color: white;
+}
+
+.hero-nosotros h1 {
+    color: #B37A23;
+    text-transform: uppercase;
+    font-size: 2.5rem;
+}
+
+/* Grid de Coaches */
+.grid-coaches {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    padding: 60px 10%;
+    background-color: #f4f4f4;
+}
+
+.tarjeta-coach {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-coach:hover {
+    transform: translateY(-10px);
+}
+
+.foto-coach img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover; /* Para que las fotos de los coaches no se deformen */
+}
+
+.info-coach {
+    padding: 25px;
+    text-align: center;
+}
+
+.info-coach h3 {
+    margin: 0;
+    color: #1B263B;
+}
+
+.info-coach span {
+    color: #B37A23;
+    font-weight: bold;
+    display: block;
+    margin: 10px 0;
+}
+
+.info-coach p {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.5;
+}
