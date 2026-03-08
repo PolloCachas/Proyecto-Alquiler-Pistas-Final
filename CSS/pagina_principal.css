@@ -12,8 +12,8 @@ body, html {
 #barra-navegacion {
     display: flex;
     width: 100%;
-    height: 70px; /* Altura más angosta y controlada */
-    background-color: #1B263B; /* Azul marino de fondo */
+    height: 70px;
+    background-color: #1B263B;
     justify-content: space-between;
     align-items: center;
     padding: 0 40px;
@@ -328,9 +328,9 @@ section, div {
 .contenedor_shorts {
     display: flex;
     gap: 20px;
-    overflow-x: auto; /* Activa el scroll horizontal como en YouTube */
+    overflow-x: auto;
     padding-bottom: 20px;
-    scrollbar-width: thin; /* Para que la barra de scroll sea finita */
+    scrollbar-width: thin;
     scrollbar-color: #B37A23 transparent;
 }
 
@@ -344,8 +344,8 @@ section, div {
 }
 
 .video_short {
-    flex: 0 0 250px; /* Tamaño fijo para que no se encojan */
-    height: 445px;   /* Proporción vertical */
+    flex: 0 0 250px;
+    height: 445px;
     background-color: #000;
     border-radius: 15px;
     overflow: hidden;
@@ -362,7 +362,7 @@ section, div {
 .video_short video {
     width: 100%;
     height: 100%;
-    object-fit: cover; /* Para que el vídeo llene todo el espacio */
+    object-fit: cover;
 }
 
 .info_short {
