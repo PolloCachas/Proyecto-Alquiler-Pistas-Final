@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>alquiler</title>
+    <link rel="stylesheet" href="/CSS/alquiler.css">
+</head>
+<body>
+
+    <header id="barra-navegacion">
+
+        <div id="logo-contenedor">
+            <a href="/HTML/pagina_principal.html">
+                <img src="/IMG/logo_albatera_sport.png" alt="Albatera Sport">
+            </a>
+
+        </div>
+
+        <nav id="menu-principal">
+
+            <a href="/HTML/torneos.html" class="enlace-nav">Torneos</a>
+
+            <a href="/HTML/rankings.html" class="enlace-nav">Ranking</a>
+
+            <a href="/HTML/nosotros.html" class="enlace-nav">Nosotros</a>
+
+            <a href="/HTML/alquiler.html" class="enlace-nav">Alquiler</a>
+
+        </nav>
+
+        <div id="acciones-usuario">
+
+            <a href="/HTML/index.html" title="Mi Perfil" class="icono-link">
+
+                <img src="/IMG/icono_usuario.png" alt="Usuario">
+
+            </a>
+            <a href="/HTML/index.html" title="Cerrar Sesión" class="icono-link">
+
+                <img src="/IMG/icono_cerrar_sesion.png" alt="Salir">
+
+            </a>
+        </div>
+
+    </header>
+
+    <main id="cuerpo-alquiler">
+    <section class="encabezado-azul">
+        <h1>Reserva tu Pista</h1>
+        <p>Escribe el código que viste en la tabla de horarios.</p>
+    </section>
+
+    <div class="caja-formulario">
+        <form>
+            <div class="grupo">
+                <label>Código del horario:</label>
+                <input type="text" class="entrada" placeholder="Ejemplo: F-L16">
+            </div>
+
+            <div class="grupo">
+                <label>Elige deporte:</label>
+                <select class="entrada">
+                    <option>Fútbol</option>
+                    <option>Tenis</option>
+                    <option>Voleibol</option>
+                </select>
+            </div>
+
+            <div class="grupo">
+                <label>Tu nombre:</label>
+                <input type="text" class="entrada" placeholder="Nombre completo">
+            </div>
+
+            <div class="grupo">
+                <label>Tu correo:</label>
+                <input type="email" class="entrada" placeholder="Email de contacto">
+            </div>
+
+            <button type="submit" class="boton-enviar">RESERVAR AHORA</button>
+        </form>
+    </div>
+</main>
+    
+</body>
+</html>
